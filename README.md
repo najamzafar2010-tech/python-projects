@@ -19,3 +19,16 @@ More projects coming soon!
 
 ## My Goal
 To become a professional software developer.
+
+ To-Do List App
+
+A Python task management application with permanent storage.
+
+Features:
+
+- Add tasks
+- View tasks
+- Delete tasks
+- Mark tasks as completed
+- Save and load tasks using JSON
+- Handle missing files
