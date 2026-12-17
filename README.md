@@ -20,7 +20,7 @@ More projects coming soon!
 ## My Goal
 To become a professional software developer.
 
- To-Do List App
+## To-Do List App
 
 A Python task management application with permanent storage.
 
@@ -32,3 +32,17 @@ Features:
 - Mark tasks as completed
 - Save and load tasks using JSON
 - Handle missing files
+
+## Student Grade Management System
+
+A Python application for managing student records and calculating academic results.
+
+Features:
+
+- Add student records
+- Enter subject marks
+- Calculate average marks
+- Assign grades
+- View student results
+- Search students
+- Save and load records using JSON
